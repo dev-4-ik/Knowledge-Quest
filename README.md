@@ -203,20 +203,6 @@ The application is fully responsive and works on:
 - Safari 13+
 - Edge 80+
 
-## 📄 License
-
-This project is open source and available under the MIT License.
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📧 Contact
-
-For questions or support, please contact: support@knowledgequest.com
-
----
-
 <p align="center">
   Made with ❤️ for يوم العلم الجزائري
 </p>
